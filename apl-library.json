@@ -3,7 +3,7 @@
  "package": "casbin_sqlalchemy_adapter",
  "version": "1.0.0",
  "title": "مكتبة casbin_sqlalchemy_adapter للغة APL",
- "description": "مكتبة casbin_sqlalchemy_adapter للغة APL. كلمات عربية للغة APL تلف حزمة casbin_sqlalchemy_adapter.",
+ "description": "موصّل SQLAlchemy لـ Casbin بأسماء عربية: الموديل الأساسي وإضافة السياسات.",
  "entry": "casbin_sqlalchemy_adapter_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
